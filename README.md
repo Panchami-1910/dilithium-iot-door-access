@@ -130,7 +130,7 @@ dilithium-iot-door-access/
 
 ## Project context
 
-Developed as a university project in the M.Sc. Applied Computer Science programme at **Hochschule Schmalkalden** (SUASecLab).
+Developed as a university project in the M.Sc. Applied Computer Science programme at **Hochschule Schmalkalden** .
 
 ## Author
 
