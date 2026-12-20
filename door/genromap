@@ -1,0 +1,6 @@
+#!/bin/sh
+set -e
+MAX_MAKE_JOBS=${MAX_MAKE_JOBS:-1}
+
+# run make in THIS outer folder (where project.mk is included)
+make -j${MAX_MAKE_JOBS}

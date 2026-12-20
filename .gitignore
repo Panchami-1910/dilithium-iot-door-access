@@ -1,0 +1,7 @@
+﻿build_out/
+*.log
+*.bin
+*.elf
+*.map
+screenlog.*
+.Trash-*/
