@@ -27,7 +27,7 @@
 #include "door_app.h"   // door_app_start()
 
 /* OPTIONAL: laptop logger IP (same as gateway) */
-#define LOGGER_IP   "10.186.235.222"
+#define LOGGER_IP   "192.168.1.100"   /* set to your laptop/RPi logger IP */
 #define LOGGER_PORT 9000
 
 /* WiFi ENV keys */

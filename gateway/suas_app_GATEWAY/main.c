@@ -52,7 +52,7 @@
 #define WIFI_AP_PSM_INFO_CHANNEL        "conf_ap_channel"
 
 /* Laptop/RPi logger (CHANGE THIS to your laptop WiFi IP from `ip a`) */
-#define LOGGER_IP   "10.176.218.222"
+#define LOGGER_IP   "192.168.1.100"
 #define LOGGER_PORT 9000
 
 /* UDP listen port (door <-> gateway) */
@@ -138,9 +138,13 @@ static void put_u32_le(uint8_t *p, uint32_t v)
 }
 
 /* ---------- allow list ---------- */
+/* Set this to the UID of your authorised RFID card (8 hex chars, printed by the door on scan) */
+#define ALLOWED_UID   "AABBCCDD"
+#define ALLOWED_NAME  "Authorized User"
+
 static int uid_is_allowed_hex8(const char *uid8)
 {
-    return (uid8 && (strcmp(uid8, "69DBAF05") == 0));
+    return (uid8 && (strcmp(uid8, ALLOWED_UID) == 0));
 }
 
 /* ---------- helpers ---------- */
@@ -296,7 +300,7 @@ static void _connect_wifi(void)
 static const char* gw_name_for_uid(const char *uid8)
 {
     if (!uid8) return "UNKNOWN";
-    if (strcmp(uid8, "69DBAF05") == 0) return "Panchami Satheesan";
+    if (strcmp(uid8, ALLOWED_UID) == 0) return ALLOWED_NAME;
     return "UNKNOWN";
 }
 
